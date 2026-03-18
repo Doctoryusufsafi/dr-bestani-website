@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Mustapha Bestani — Chirurgien Orthopédiste & Traumatologue | El Jadida</title>
+    <meta name="description" content="Dr. Mustapha Bestani, chirurgien orthopédiste et traumatologue à El Jadida, Maroc. Spécialiste en chirurgie prothétique, arthroscopie, chirurgie de la main.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Language Switcher -->
+    <div class="lang-bar">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="ar">عربي</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="es">ES</button>
+        <button class="lang-btn" data-lang="de">DE</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">⚕</span>
+                <span class="logo-text">Dr. Bestani</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" data-i18n="nav_home">Accueil</a></li>
+                <li><a href="#about" data-i18n="nav_about">À Propos</a></li>
+                <li><a href="#specializations" data-i18n="nav_specs">Spécialisations</a></li>
+                <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                <li><a href="#contact" class="nav-cta" data-i18n="nav_rdv">Prendre RDV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" data-i18n="hero_badge">Chirurgien Orthopédiste & Traumatologue</div>
+                <h1 class="hero-title">Dr. Mustapha <span class="accent">Bestani</span></h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">Excellence chirurgicale et soins personnalisés au cœur d'El Jadida. Formé en France, au service de votre mobilité.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label" data-i18n="stat_exp">Ans d'Expérience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label" data-i18n="stat_specs">Spécialisations</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">🇫🇷🇲🇦</span>
+                        <span class="stat-label" data-i18n="stat_formation">Formation Franco-Marocaine</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary" data-i18n="hero_cta">Prendre Rendez-vous</a>
+                    <a href="#about" class="btn btn-outline" data-i18n="hero_cta2">En Savoir Plus</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card glass">
+                    <div class="hero-avatar">
+                        <div class="avatar-placeholder">
+                            <span>Dr. MB</span>
+                        </div>
+                    </div>
+                    <div class="hero-card-info">
+                        <h3>Dr. Mustapha Bestani</h3>
+                        <p data-i18n="hero_card_spec">Orthopédie & Traumatologie</p>
+                        <div class="hero-card-location">
+                            <span>📍</span>
+                            <span>El Jadida, Maroc</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span data-i18n="hero_scroll">Défiler vers le bas</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="about_tag">Parcours d'Excellence</span>
+                <h2 class="section-title" data-i18n="about_title">À Propos du Dr. Bestani</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-i18n="about_p1">Le Dr. Mustapha Bestani est un chirurgien orthopédiste et traumatologue de renom, exerçant à El Jadida, Maroc. Fort d'une formation d'excellence acquise entre le Maroc et la France, il met son expertise au service de ses patients avec professionnalisme et humanité.</p>
+                    <p data-i18n="about_p2">Membre de la Société Internationale de Chirurgie Orthopédique, il maîtrise les techniques chirurgicales les plus avancées, de la chirurgie prothétique à la microchirurgie de la main.</p>
+                </div>
+                <div class="about-formation">
+                    <h3 data-i18n="about_formation_title">Formation & Diplômes</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass">
+                                <span class="timeline-flag">🇲🇦</span>
+                                <h4 data-i18n="form_1_title">Doctorat en Médecine</h4>
+                                <p data-i18n="form_1_desc">Faculté de Médecine et Pharmacie de Casablanca</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass">
+                                <span class="timeline-flag">🇫🇷</span>
+                                <h4 data-i18n="form_2_title">Internat — Centre Hospitalier de Valence</h4>
+                                <p data-i18n="form_2_desc">Rhône-Alpes, France — Service de Chirurgie Orthopédique</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass">
+                                <span class="timeline-flag">🇫🇷</span>
+                                <h4 data-i18n="form_3_title">Internat — Hôpitaux de Bordeaux</h4>
+                                <p data-i18n="form_3_desc">Formation hospitalière en chirurgie orthopédique et traumatologie</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass">
+                                <span class="timeline-flag">🇫🇷</span>
+                                <h4 data-i18n="form_4_title">DU Pathologie Chirurgicale de l'Appareil Locomoteur</h4>
+                                <p data-i18n="form_4_desc">Université de Créteil, France</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass">
+                                <span class="timeline-flag">🏅</span>
+                                <h4 data-i18n="form_5_title">Diplômes Complémentaires</h4>
+                                <p data-i18n="form_5_desc">Physiologie et Médecine du Sport • Échographie de l'Appareil Locomoteur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="affiliation-banner glass">
+                <span>🏛️</span>
+                <p data-i18n="affiliation">Membre de la Société Internationale de Chirurgie Orthopédique</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specializations Section -->
+    <section class="specializations" id="specializations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="specs_tag">Expertise Chirurgicale</span>
+                <h2 class="section-title" data-i18n="specs_title">Spécialisations</h2>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-card glass">
+                    <div class="spec-icon">🦴</div>
+                    <h3 data-i18n="spec_1">Chirurgie Prothétique</h3>
+                    <p data-i18n="spec_1_d">Hanche, genou, épaule — Prothèses articulaires de dernière génération</p>
+                </div>
+                <div class="spec-card glass">
+                    <div class="spec-icon">🤲</div>
+                    <h3 data-i18n="spec_2">Chirurgie de la Main</h3>
+                    <p data-i18n="spec_2_d">Microchirurgie, nerfs périphériques, canal carpien, maladie de Dupuytren</p>
+                </div>
+                <div class="spec-card glass">
+                    <div class="spec-icon">🔬</div>
+                    <h3 data-i18n="spec_3">Arthroscopie</h3>
+                    <p data-i18n="spec_3_d">Interventions mini-invasives pour genou, épaule, cheville et poignet</p>
+                </div>
+                <div class="spec-card glass">
+                    <div class="spec-icon">🏃</div>
+                    <h3 data-i18n="spec_4">Médecine du Sport</h3>
+                    <p data-i18n="spec_4_d">Ligaments croisés, traumatismes sportifs, rééducation fonctionnelle</p>
+                </div>
+                <div class="spec-card glass">
+                    <div class="spec-icon">🦶</div>
+                    <h3 data-i18n="spec_5">Chirurgie du Pied & Cheville</h3>
+                    <p data-i18n="spec_5_d">Hallux valgus, chirurgie de la cheville, pathologies du pied</p>
+                </div>
+                <div class="spec-card glass">
+                    <div class="spec-icon">🦷</div>
+                    <h3 data-i18n="spec_6">Chirurgie du Rachis</h3>
+                    <p data-i18n="spec_6_d">Colonne vertébrale, hernies discales, pathologies rachidiennes</p>
+                </div>
+                <div class="spec-card glass">
+                    <div class="spec-icon">🔧</div>
+                    <h3 data-i18n="spec_7">Chirurgie Réparatrice</h3>
+                    <p data-i18n="spec_7_d">Reconstruction des membres, chirurgie traumatologique complexe</p>
+                </div>
+                <div class="spec-card glass">
+                    <div class="spec-icon">👶</div>
+                    <h3 data-i18n="spec_8">Orthopédie Pédiatrique</h3>
+                    <p data-i18n="spec_8_d">Chirurgie orthopédique de l'enfant, corrections squelettiques</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="serv_tag">Nos Prestations</span>
+                <h2 class="section-title" data-i18n="serv_title">Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h3 data-i18n="serv_1">Consultations Orthopédiques</h3>
+                    <p data-i18n="serv_1_d">Diagnostic précis et plan de traitement personnalisé pour chaque patient.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <h3 data-i18n="serv_2">Radiologie</h3>
+                    <p data-i18n="serv_2_d">Imagerie médicale avancée pour un diagnostic complet et fiable.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h3 data-i18n="serv_3">Chirurgie</h3>
+                    <p data-i18n="serv_3_d">Interventions chirurgicales de pointe pour fractures, articulations et prothèses.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <h3 data-i18n="serv_4">Rééducation Post-opératoire</h3>
+                    <p data-i18n="serv_4_d">Suivi personnalisé et programme de rééducation pour une récupération optimale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">Nous Joindre</span>
+                <h2 class="section-title" data-i18n="contact_title">Contact & Localisation</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card glass">
+                        <div class="contact-icon">📍</div>
+                        <h3 data-i18n="contact_cabinet">Cabinet</h3>
+                        <p>N°17, Centre d'Affaires Ibn Badis<br>Bd Ibn Badis, 24000 El Jadida</p>
+                    </div>
+                    <div class="contact-card glass">
+                        <div class="contact-icon">🏥</div>
+                        <h3 data-i18n="contact_clinique">Clinique</h3>
+                        <p>Clinique Ibn Badiss<br>N°10 Av. Ibn Badiss, El Jadida</p>
+                    </div>
+                    <div class="contact-card glass">
+                        <div class="contact-icon">📞</div>
+                        <h3 data-i18n="contact_tel">Téléphone</h3>
+                        <p><a href="tel:+212523342004">0523 34 20 04</a><br><a href="tel:+212662114383">+212 662-114383</a></p>
+                    </div>
+                    <div class="contact-card glass">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:mbestani@hotmail.fr">mbestani@hotmail.fr</a></p>
+                    </div>
+                    <div class="contact-card glass">
+                        <div class="contact-icon">🕐</div>
+                        <h3 data-i18n="contact_rdv">Rendez-vous</h3>
+                        <p data-i18n="contact_rdv_d">Consultations sur rendez-vous uniquement. Appelez pour réserver votre créneau.</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3356.5!2d-8.5!3d33.25!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda9b1a0c9f6e7d3%3A0x0!2sEl%20Jadida!5e0!3m2!1sfr!2sma!4v1" width="100%" height="100%" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚕</span>
+                    <span class="logo-text">Dr. Mustapha Bestani</span>
+                    <p data-i18n="footer_desc">Chirurgien Orthopédiste & Traumatologue — El Jadida, Maroc</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_nav">Navigation</h4>
+                    <a href="#hero" data-i18n="nav_home">Accueil</a>
+                    <a href="#about" data-i18n="nav_about">À Propos</a>
+                    <a href="#specializations" data-i18n="nav_specs">Spécialisations</a>
+                    <a href="#contact" data-i18n="nav_contact">Contact</a>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-i18n="footer_contact">Contact</h4>
+                    <p>📞 0523 34 20 04</p>
+                    <p>📱 +212 662-114383</p>
+                    <p>📍 El Jadida, Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Dr. Mustapha Bestani. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
